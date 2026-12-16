@@ -238,6 +238,3 @@ iPad 协议方案，2025-12 起被社区作为 Gewechat 的替代，常与 AstrB
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，转载请注明出处。
 
----
-
-本仓库不隶属于腾讯。“微信”“企业微信”“WeChat”“WeCom”是腾讯公司的商标，此处仅用于说明兼容对象。
